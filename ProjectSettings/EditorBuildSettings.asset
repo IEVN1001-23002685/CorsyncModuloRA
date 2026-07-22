@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Auras/AuraNeutral.unity
+    guid: 9b72e68483596b2419b4aa664c4245ca
+  - enabled: 1
+    path: Assets/Scenes/Auras/AuraRoja.unity
+    guid: 86488f12d2cffc643858d533373ea194
+  - enabled: 1
+    path: Assets/Scenes/Auras/AuraAzul.unity
+    guid: bbc14e09ff120b748addb6d1e5b5a0df
+  - enabled: 1
+    path: Assets/Scenes/Auras/AuraVerde.unity
+    guid: d5b01ed5c88a6e1478231658906cb864
+  - enabled: 1
+    path: Assets/Scenes/Auras/AuraVioleta.unity
+    guid: 3aff4902f9a75844281033b0e2b0e7a6
+  - enabled: 1
+    path: Assets/Scenes/Auras/AuraNaranja.unity
+    guid: 01e813a47b2ce874eb0b3e16b9866c23
+  - enabled: 1
+    path: Assets/Scenes/Auras/AuraRosa.unity
+    guid: beceae4a47c2d5b4ca499bd91942e685
+  m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 3c63dd21ce2dafb49b24109d135e1ed8, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 10e678b2b209b8a43887f553dd4cc981, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 8e282b086ac5446409aacd621b87828a, type: 2}
